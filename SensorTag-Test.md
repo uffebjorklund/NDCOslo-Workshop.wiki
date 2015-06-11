@@ -1,22 +1,43 @@
 Create a app.js file with nano
-
     
     nano app.js
     
-Type a basic nodejs script for connecting to the sensortag. Since there might be many tags around we benefit from using the UUID of the tags
+Type some basic nodejs for connecting to the sensortag. Since there might be many tags around we benefit from using the UUID of the tags
+
+1. Discover
+2. Connect
+3. Enable Service
+4. Enable Notification
+5. Setup Notification
     
-    var uuid = '34b1f7d505d7'
-    sensor.discoverByUuid(uuid,function(tag){
-        console.log(tag);
-        tag.connectAndSetUp(function(err){
-            console.log('error connecting', err);
-        });
-        tag.enableIrTemperature(function(err){
-            console.log('error enabling ir-temp', err);
-        });
-        sensorTag.on('irTemperatureChange', function(objectTemperature, ambientTemperature) {
-            console.log('\tobject temperature = %d °C', objectTemperature.toFixed(1));
-            console.log('\tambient temperature = %d °C', ambientTemperature.toFixed(1))
-        });
-    });
+    
+    var init = function(){    
+        // 1
+        SensorTag.discover(function(tag) {
+            // 2
+            tag.connectAndSetUp(enableIrTemp);
+        };
+    };
+    
+    // 3
+    function enableIrTemp() {
+        console.log('enableIRTemperatureSensor');     
+        tag.enableIrTemperature(startNotification);
+    };
+    
+    // 4
+    function startNotification() {
+   	tag.notifyIrTemperature(listenForTempReading);
+    };
+
+    // 5
+    function listenForTempReading() {
+        tag.on('irTemperatureChange', function(objectTemp, ambientTemp) {
+	    console.log('\tObject Temp = %d deg. C', objectTemp.toFixed(1));
+	    console.log('\tAmbient Temp = %d deg. C', ambientTemp.toFixed(1));
+	});
+    };
+
+    //Start
+    init();
     
