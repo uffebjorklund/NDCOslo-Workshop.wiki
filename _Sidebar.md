@@ -5,9 +5,9 @@
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Connecting)  
 [Update](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Update)
 ####BLE
-Install  
-Configure  
-Test  
+[Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Install)  
+[Configure](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Configure)  
+[Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Test)    
 ####NODEJS
 Install  
 #### Node SensorTag
