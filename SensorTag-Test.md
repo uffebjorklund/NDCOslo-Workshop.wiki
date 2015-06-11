@@ -9,6 +9,8 @@ Type some basic nodejs for connecting to the sensortag. Since there might be man
 3. Enable Service
 4. Enable Notification
 5. Setup Notification
+
+***
     
     
     var init = function(){    
@@ -16,7 +18,7 @@ Type some basic nodejs for connecting to the sensortag. Since there might be man
         SensorTag.discover(function(tag) {
             // 2
             tag.connectAndSetUp(enableIrTemp);
-        };
+        });
     };
     
     // 3
@@ -27,17 +29,17 @@ Type some basic nodejs for connecting to the sensortag. Since there might be man
     
     // 4
     function startNotification() {
-   	tag.notifyIrTemperature(listenForTempReading);
+    	tag.notifyIrTemperature(listenForTempReading);
     };
-
+    
     // 5
     function listenForTempReading() {
         tag.on('irTemperatureChange', function(objectTemp, ambientTemp) {
-	    console.log('\tObject Temp = %d deg. C', objectTemp.toFixed(1));
-	    console.log('\tAmbient Temp = %d deg. C', ambientTemp.toFixed(1));
-	});
+            console.log('\tObject Temp = %d deg. C', objectTemp.toFixed(1));
+            console.log('\tAmbient Temp = %d deg. C', ambientTemp.toFixed(1));
+        });
     };
-
+    
     //Start
     init();
     
