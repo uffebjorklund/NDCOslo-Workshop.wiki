@@ -1,1 +1,1 @@
-![Team XSockets.NET](https://pbs.twimg.com/profile_images/2458927537/rtegqmwgxj11ajojrdbz_400x400.png)
+![Team XSockets.NET](https://pbs.twimg.com/profile_images/2458927537/rtegqmwgxj11ajojrdbz_100x100.png)
