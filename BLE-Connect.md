@@ -31,4 +31,3 @@ The complete operation would look like
     Connection successful
     [34:B1:F7:D5:05:D7][LE]>
     
-**Write down the uuid of the sensor to use later on**
