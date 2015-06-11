@@ -2,14 +2,18 @@ The WiFi should already be configured for your Raspberry Pi, but if not you can 
 
 #### Find WiFi adapter & connect
     
-    //To see the name of the adapter (probably wlan0)
-    iwconfig
+    //scan for networks
+    iwlist wlan0 scan
     
-    //Enable wlan0 if not on already
-    ifconfig wlan0 up
-
-    //Connect to the WiFi. [name] is TeamXSockets and the key is not needed
-    iwconfig wlan0 essid [name]
-    //Note: If the router has a password the commands should look like below
-    iwconfig wlan0 essid [name] key s:[password]
+    //Edit the wpa_supplicant file to use "TeamXSockets" network
+    nano /etc/wpa_supplicant/wpa_supplicant.conf
     
+    //Add the network to the file
+    network={
+        ssid="TeamXSockets"
+        key_mgmt=NONE
+    }
+    
+    //Check status with
+    iwconfig wlan0
+    ip addr show wlan0
