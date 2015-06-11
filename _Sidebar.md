@@ -1,20 +1,20 @@
-##Raspberry Pi
-###BLE
+###Raspberry Pi
+####BLE
 Install  
 Configure  
 Test  
-###NODEJS
+####NODEJS
 Install  
-### Node SensorTag
+#### Node SensorTag
 Install
 Test    
-### Node XSockets.NET
+#### Node XSockets.NET
 Install  
 Test  
-##Visual Studio
-###Message Broker
-###Web
-###Worker Role
+###Visual Studio
+####Message Broker
+####Web
+####Worker Role
 ##Azure
 ###Azure Service Bus - Scale Out
 ##MQTT
