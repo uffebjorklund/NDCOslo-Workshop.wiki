@@ -8,13 +8,13 @@
     
     mkdir bluez
     cd bluez
-    wget www.kernel.org/pub/linux/bluetooth/bluez-5.28.tar.xz
+    wget www.kernel.org/pub/linux/bluetooth/bluez-5.30.tar.xz
     
 ####Unzip, Compile, Install
     
-    unxz bluez-5.28.tar.xz
-    tar xvf bluez-5.28.tar
-    cd bluez-5.28
+    unxz bluez-5.30.tar.xz
+    tar xvf bluez-5.30.tar
+    cd bluez-5.30
     ./configure --disable-systemd
     make (this takes a while, go grab a coffee)
     make install
