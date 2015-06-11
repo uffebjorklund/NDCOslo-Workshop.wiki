@@ -1,3 +1,6 @@
+###Pre-Req
+Software  
+Hardware  
 ###Raspberry Pi
 
 ***
