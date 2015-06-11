@@ -15,8 +15,11 @@
     unxz bluez-5.30.tar.xz
     tar xvf bluez-5.30.tar
     cd bluez-5.30
-    ./configure --disable-systemd
+
+    ./configure --prefix=/usr         \
+                --disable-systemd     &&
     make (this takes a while, go grab a coffee)
+
     make install
     
 Now, reboot with the BLE adapter inserted.
