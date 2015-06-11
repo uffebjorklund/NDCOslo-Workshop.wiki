@@ -1,3 +1,4 @@
+[Home](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/)  
 ###Pre-Req
 [Software](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Software)  
 [Hardware](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Hardware)  
