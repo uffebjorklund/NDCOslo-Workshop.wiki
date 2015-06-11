@@ -1,10 +1,8 @@
 ##Raspberry Pi
 ###BLE
-Install
-Configure
-Test
-
+Install  
+Configure  
+Test  
 ###NODEJS
-Install
-
+Install  
 ### Node SensorTag (CC2650/CC2541)
