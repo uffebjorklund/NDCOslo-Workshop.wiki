@@ -15,8 +15,8 @@
 ####NODEJS
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Node-Install)  
 #### Node SensorTag
-Install
-Test    
+[Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/SensorTag-Install)  
+[Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/SensorTag-Test)  
 #### Node XSockets.NET
 Install  
 Test  
