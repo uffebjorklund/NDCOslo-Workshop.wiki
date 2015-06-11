@@ -1,4 +1,7 @@
 ###Raspberry Pi
+
+***
+
 ####BLE
 Install  
 Configure  
@@ -12,11 +15,17 @@ Test
 Install  
 Test  
 ###Visual Studio
+
+***
+
 ####Message Broker
 ####Web
 ####Worker Role
-##Azure
-###Azure Service Bus - Scale Out
-##MQTT
-###Client
-###Protocol Plugin
+###Azure
+
+***
+
+####Azure Service Bus - Scale Out
+###MQTT
+####Client
+####Protocol Plugin
