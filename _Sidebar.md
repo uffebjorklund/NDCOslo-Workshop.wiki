@@ -1,8 +1,14 @@
 [Home](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/)  
 ###Pre-Req
+
+***
+
 [Software](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Software)  
 [Hardware](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Hardware)  
 ###Raspberry Pi
+
+***
+
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Connecting)  
 [Configuration](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Configuration)  
 [WiFi](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-WiFi)  
