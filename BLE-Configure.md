@@ -1,6 +1,6 @@
 ### Make sure BLE is up
 
-Navigate to the folder where Bluez was installed (in my case /usr/lib/bluez-5.28/)
+Navigate to the folder where Bluez was installed (in my case /usr/lib/bluez-5.30/)
 
 Run:
     
@@ -31,7 +31,7 @@ Now, when we run the hcifonfig the BLE will be UP.
 
 1. Make sure the `hciconfig` command can be run from anywhere. Note that your path might be different
     
-    `cp /bluez/bluez-5.28/tools/hciconfig /usr/local/bin`
+    `cp /usr/lib/bluez-5.30/tools/hciconfig /usr/local/bin`
     
 2. Add the command to crontab
 
