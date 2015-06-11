@@ -24,9 +24,10 @@ This will return something like
 Then just write "connect"
 
 The complete operation would look like
-
-root@raspberrypi:/# gatttool -b 34:B1:F7:D5:05:D7 -I
-[34:B1:F7:D5:05:D7][LE]> connect
-Attempting to connect to 34:B1:F7:D5:05:D7
-Connection successful
-[34:B1:F7:D5:05:D7][LE]>
+    
+    root@raspberrypi:/# gatttool -b 34:B1:F7:D5:05:D7 -I
+    [34:B1:F7:D5:05:D7][LE]> connect
+    Attempting to connect to 34:B1:F7:D5:05:D7
+    Connection successful
+    [34:B1:F7:D5:05:D7][LE]>
+    
