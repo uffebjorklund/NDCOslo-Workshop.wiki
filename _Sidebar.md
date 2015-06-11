@@ -5,4 +5,18 @@ Configure
 Test  
 ###NODEJS
 Install  
-### Node SensorTag (CC2650/CC2541)
+### Node SensorTag
+Install
+Test    
+### Node XSockets.NET
+Install  
+Test  
+##Visual Studio
+###Message Broker
+###Web
+###Worker Role
+##Azure
+###Azure Service Bus - Scale Out
+##MQTT
+###Client
+###Protocol Plugin
