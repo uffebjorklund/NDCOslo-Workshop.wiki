@@ -16,7 +16,7 @@
     sudo tar xvf bluez-5.28.tar
     cd bluez-5.28
     sudo ./configure --disable-systemd
-    sudo make
+    sudo make (this takes a while, go grab a coffee)
     sudo make install
     
 Now, reboot with the BLE adapter inserted.
