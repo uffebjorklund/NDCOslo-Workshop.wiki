@@ -1,6 +1,6 @@
 The WiFi should already be configured for your Raspberry Pi, but if not you can connect to the workshop WLAN this way.
 
-#### Find the WiFi adapter
+#### Find WiFi adapter & connect
     
     //To see the name of the adapter (probably wlan0)
     iwconfig
