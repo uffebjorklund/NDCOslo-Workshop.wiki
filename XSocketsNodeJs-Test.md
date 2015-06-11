@@ -1,4 +1,4 @@
-#### Code
+### Code
 Create a new file with `nano comm.js` and write a simple test. Replace the IP with the IP of your development machine.
 
     var xsockets = require('xsockets.net');
@@ -20,7 +20,7 @@ Create a new file with `nano comm.js` and write a simple test. Replace the IP wi
     }
     c.open();
     
-####Test
+###Test
 
 Run the test with `node comm.js` 
 
