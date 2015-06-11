@@ -10,7 +10,7 @@
 ####BLE
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Install)  
 [Configure](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Configure)  
-[Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Test)    
+[Connect](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Connect)    
 ####NODEJS
 Install  
 #### Node SensorTag
