@@ -4,7 +4,8 @@
 [Hardware](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Hardware)  
 ###Raspberry Pi
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Connecting)  
-[Update](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Update)
+[Update](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Update)  
+[WiFi](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-WiFi)  
 ####BLE
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Install)  
 [Configure](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Configure)  
