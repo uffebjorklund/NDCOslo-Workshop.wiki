@@ -31,13 +31,13 @@ Now, when we run the hcifonfig the BLE will be UP.
 
 1. Make sure the `hciconfig` command can be run from anywhere. Note that your path might be different
     
-    cp /bluez/bluez-5.28/tools/hciconfig /usr/local/bin
+    `cp /bluez/bluez-5.28/tools/hciconfig /usr/local/bin`
     
 2. Add the command to crontab
 
-    crontab -e
+    `crontab -e`
     
 3. Add the line
     
-    @reboot sudo hciconfig hci0 up
+    `@reboot sudo hciconfig hci0 up`
     
