@@ -28,16 +28,12 @@ Now, when we run the hcifonfig the BLE will be UP.
         TX bytes:2729 acl:98 sco:0 commands:113 errors:0
 
 ### Enable BLE at startup
-
-1. Make sure the `hciconfig` command can be run from anywhere. Note that your path might be different
     
-    `cp /usr/lib/bluez-5.30/tools/hciconfig /usr/local/bin`
-    
-2. Add the command to crontab
+1. Edit crontab
 
     `crontab -e`
     
-3. Add the line
+2. Add the line
     
     `@reboot sudo hciconfig hci0 up`
     
