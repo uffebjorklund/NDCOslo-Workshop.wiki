@@ -13,7 +13,7 @@
 [Connect](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Connect)  
 [Read/Write](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-ReadWrite)    
 ####NODEJS
-Install  
+[Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Node-Install)  
 #### Node SensorTag
 Install
 Test    
