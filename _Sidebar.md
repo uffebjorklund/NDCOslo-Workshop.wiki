@@ -1,6 +1,6 @@
 ###Pre-Req
 Software  
-Hardware  
+[Hardware](xsockets.net)  
 ###Raspberry Pi
 
 ***
