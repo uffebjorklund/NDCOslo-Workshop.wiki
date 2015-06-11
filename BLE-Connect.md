@@ -7,7 +7,8 @@ When a device is found you will see something like
     
     34:B1:F7:D5:05:D7 SensorTag
     
-    
+_Write the uuid of your tag down to use later on._    
+
 ### 2. Register GATTTOOL
     
     cp /usr/lib/bluez-5.30/attrib/gatttool /usr/local/bin
