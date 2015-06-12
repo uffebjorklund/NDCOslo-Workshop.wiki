@@ -26,23 +26,27 @@
 #### Node XSockets.NET
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)  
 [Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Test)  
-###Visual Studio
+###XSockets
 
 ***
 
+####Hosting
+[Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
+[Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
 ####Message Broker
-####Web
-####Worker Role
-###Azure
-
-***
-
 ####Azure Service Bus - Scale Out
-###MQTT
-####Client
-####Protocol Plugin
+
+###Clients
 
 ***
+
+####Web
+####Putty
+####C#
+####Custom
+####MQTT
+#####Client
+#####Protocol Plugin
 
 ###Links
 TBD
