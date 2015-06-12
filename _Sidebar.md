@@ -24,9 +24,12 @@
 ####Hosting
 [Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
 [Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
-####Message Broker
-[Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Broker-basics)  
-[Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Broker-adding-state)  
+####Sensor Controller
+[Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-basics)  
+[Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-adding-state)  
+####Monitor Controller
+[Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-basics)  
+[Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-adding-state)  
 ####Scale Out
 
 ##Clients
