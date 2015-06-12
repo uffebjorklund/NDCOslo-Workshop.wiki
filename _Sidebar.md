@@ -34,7 +34,7 @@
 [Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
 [Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
 ####Message Broker
-####Azure Service Bus - Scale Out
+####Scale Out
 
 ###Clients
 
