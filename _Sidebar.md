@@ -1,11 +1,11 @@
 [Home](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/)  
-###Pre-Req
+##Pre-Req
 
 ***
 
 [Software](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Software)  
 [Hardware](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Hardware)  
-###Raspberry Pi
+##Raspberry Pi
 
 ***
 
@@ -26,7 +26,7 @@
 #### Node XSockets.NET
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)  
 [Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Test)  
-###XSockets
+##XSockets
 
 ***
 
@@ -36,7 +36,7 @@
 ####Message Broker
 ####Scale Out
 
-###Clients
+##Clients
 
 ***
 
@@ -48,5 +48,8 @@
 #####Client
 #####Protocol Plugin
 
-###Links
+##Links
+
+***
+
 TBD
