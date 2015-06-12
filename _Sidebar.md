@@ -25,7 +25,7 @@
 [Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
 [Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
 ####Message Broker
-[Basic basics](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Broker-basics)  
+[Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Broker-basics)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Broker-adding-state)  
 ####Scale Out
 
