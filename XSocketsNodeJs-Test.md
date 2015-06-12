@@ -1,3 +1,6 @@
+###Pre-Req
+Before running the test you should have [setup a XSockets self-hosted server](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)
+
 ### Code
 Create a new file with `nano comm.js` and write a simple test. Replace the IP with the IP of your development machine.
 
