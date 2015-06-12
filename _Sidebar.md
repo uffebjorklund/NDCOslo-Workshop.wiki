@@ -1,14 +1,8 @@
 [Home](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/)  
 ##Pre-Req
-
-***
-
 [Software](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Software)  
 [Hardware](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/PreReq-Hardware)  
 ##Raspberry Pi
-
-***
-
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Connecting)  
 [Configuration](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Configuration)  
 [WiFi](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-WiFi)  
@@ -27,9 +21,6 @@
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)  
 [Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Test)  
 ##XSockets
-
-***
-
 ####Hosting
 [Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
 [Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
@@ -37,9 +28,6 @@
 ####Scale Out
 
 ##Clients
-
-***
-
 ####Web
 ####Putty
 ####C#
@@ -47,9 +35,5 @@
 ####MQTT
 #####Client
 #####Protocol Plugin
-
 ##Links
-
-***
-
 TBD
