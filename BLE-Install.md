@@ -6,9 +6,8 @@
 
 ####Download
     
-    mkdir bluez
-    cd bluez
-    wget www.kernel.org/pub/linux/bluetooth/bluez-5.30.tar.xz
+    1. Navigate to /usr/lib/
+    2. wget www.kernel.org/pub/linux/bluetooth/bluez-5.30.tar.xz
     
 ####Unzip, Compile, Install
     
