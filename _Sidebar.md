@@ -30,6 +30,11 @@
 ####Monitor Controller
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-basics)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-adding-state)  
+####Testing With Putty
+[Custom protocol](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-custom-protocol)  
+[Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
+[Impersonate sensor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
+[Impersonate monitor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
 ####Scale Out
 
 ##Clients
