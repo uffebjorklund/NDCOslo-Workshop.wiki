@@ -36,7 +36,7 @@
 [Impersonate sensor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-sensor)  
 [Impersonate monitor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-monitor)  
 ####Scale Out
-[Impersonate monitor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/ScaleOut-Azure-Service-Bus)  
+[Azure Service Bus](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/ScaleOut-Azure-Service-Bus)  
 ##Clients
 ####Web
 ####Putty
