@@ -17,3 +17,13 @@ The WiFi should already be configured for your Raspberry Pi, but if not you can 
     //Check status with
     iwconfig wlan0
     ip addr show wlan0
+
+If there is no connection after a few seconds you can do
+    
+    ifdown wlan0
+    ifup wlan0
+    
+or
+    
+    reboot
+    
