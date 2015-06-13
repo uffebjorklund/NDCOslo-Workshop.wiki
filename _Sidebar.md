@@ -33,8 +33,8 @@
 ####Testing With Putty
 [Custom protocol](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-custom-protocol)  
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
-[Impersonate sensor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
-[Impersonate monitor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
+[Impersonate sensor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-sensor)  
+[Impersonate monitor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-monitor)  
 ####Scale Out
 
 ##Clients
