@@ -1,14 +1,14 @@
 By using gatttool we can now read data with `char-read-hnd <hex handle>`, and write data with `char-write-cmd <hex handle> <new value>`
 
-First we enable the IR-Temperature service by writing `01` to handle `0x24` (`0x29` if you have CC2541).
+First we enable the IR-Temperature service by writing `01` to handle `0x24` (`0x29` if you have `CC2541`).
 
 `char-write-cmd 0x24 01`
 
-Then we enable read-notification for the IR-Temperature by reading from handle 0x21 (0x25 if you have CC2541)
+Then we enable read-notification for the IR-Temperature by reading from handle `0x21` (`0x25` if you have `CC2541`)
 
 `char-read-hnd 0x21`
 
-Next we enable notification for the IR-Temperature by writing `01:00` to handle `0x22` (0x26 if you have CC2541)
+Next we enable notification for the IR-Temperature by writing `01:00` to handle `0x22` (`0x26` if you have `CC2541`)
 
 `char-write-cmd 0x22 01:00`
 
@@ -25,6 +25,6 @@ We will now start to see IR-Temperature data like
     Notification handle = 0x0021 value: 70 09 28 0b
     Notification handle = 0x0021 value: 84 09 28 0b
     
-And if we disable notifications by writing `00:00` to handle `0x22` (0x26 is you have CC2541) the information will stop.
+And if we disable notifications by writing `00:00` to handle `0x22` (`0x26` if you have `CC2541`) the information will stop.
 
 `char-write-cmd 0x22 00:00`
