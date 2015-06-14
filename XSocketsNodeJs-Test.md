@@ -1,3 +1,5 @@
+TODO: Change to NDC protocol and add NDC protocol tutorial
+
 ###Pre-Req
 Before running the test you should have [setup a XSockets self-hosted server](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)
 
