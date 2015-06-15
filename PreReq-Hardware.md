@@ -5,3 +5,5 @@
 * USB WiFi adapter
 * USB BLE adapter
 * TI-CC2650 Wireless MCU
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-XMPP)
