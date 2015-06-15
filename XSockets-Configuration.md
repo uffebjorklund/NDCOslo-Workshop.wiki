@@ -1,0 +1,1 @@
+Select `Add -> New Item` and then navigate to `XSockets.NET v5` and choose `Configruation`
