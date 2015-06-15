@@ -1,4 +1,5 @@
 ###Template
+There is a template included for ScaleOut over Azure Service Bus. Choose `add new item` and then navigate to `XSockets.NET 5` and choose `AzureServiceBusScaleOut`
 
 ###Connection String
 Login to [Azure](http://manage.windowsazure.com) and get your connection string from the service bus tab. Create a new service bus namespace if needed.
