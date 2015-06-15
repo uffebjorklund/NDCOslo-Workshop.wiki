@@ -49,5 +49,6 @@
 ####MQTT
 #####Client
 #####Protocol Plugin
-##Links
-TBD
+##Links/Resources
+[Adafruit](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)  
+[Wikipedia](https://en.wikipedia.org/wiki/Bluetooth_low_energy)  
