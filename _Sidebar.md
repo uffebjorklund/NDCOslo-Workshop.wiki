@@ -45,7 +45,7 @@
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-basics)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-adding-state)  
 [Broadcast to all](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-broadcast)  
-[Target specific clients](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-target-clients)
+[Target specific clients](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-target-clients)  
 [Confirm enable/disable](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-confirm-change)  
 ###Monitor Controller
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-basics)  
