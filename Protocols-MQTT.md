@@ -5,4 +5,4 @@
 * Simple
 * PUB/SUB
 * Efficient in embedded systems
-* Async
+* Asynchronous
