@@ -1,1 +1,1 @@
-Name and Last Value
+Add 2 properties. One `string` that will hold the `Name` of the sensor. The other property should be the `TempModel` so that we can update last known value in the `IrTempChange` method.
