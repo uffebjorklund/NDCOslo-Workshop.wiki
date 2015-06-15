@@ -1,1 +1,1 @@
-Just add a controller and override onopen and onclose
+Here we fill in our SensorController!
