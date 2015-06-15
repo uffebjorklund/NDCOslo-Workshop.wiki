@@ -32,6 +32,7 @@
 ##XSockets
 ####Hosting
 [Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
+[Configuration](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Configuration)  
 [Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
 #### npm XSockets.NET
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)  
