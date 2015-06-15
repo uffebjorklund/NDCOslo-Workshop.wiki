@@ -9,6 +9,7 @@
 [Update](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Update)  
 ####BLE
 [About](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-About)  
+[Support](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Support)  
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Install)  
 [Configure](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Configure)  
 [Connect](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Connect)  
