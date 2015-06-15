@@ -6,3 +6,4 @@
 * PUB/SUB
 * Efficient in embedded systems
 * Asynchronous
+* QOS (0,1,2)
