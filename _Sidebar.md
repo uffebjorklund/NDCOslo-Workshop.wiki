@@ -6,7 +6,7 @@
 [XMPP](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-XMPP)  
 [AMQP](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-AMQP)  
 [MQTT](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-MQTT)  
-[WebSockets](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-WS)
+[WebSockets](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-WS)  
 [Custom](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-Custom)  
 ##Raspberry Pi
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Connecting)  
