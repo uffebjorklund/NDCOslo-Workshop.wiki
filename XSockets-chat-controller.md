@@ -11,4 +11,4 @@
     }
     
 
-Lets try it with Putty together!
+Lets try it with Putty!
