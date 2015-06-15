@@ -10,6 +10,8 @@
 ####BLE
 [About](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-About)  
 [Support](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Support)  
+[GAP](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-GAP)  
+[GATT](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-GATT)  
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Install)  
 [Configure](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Configure)  
 [Connect](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Connect)  
