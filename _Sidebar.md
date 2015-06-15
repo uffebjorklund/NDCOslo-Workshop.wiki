@@ -23,13 +23,13 @@
 #### npm SensorTag
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/SensorTag-Install)  
 [Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/SensorTag-Test)  
-#### npm XSockets.NET
-[Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)  
-[Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Test)  
 ##XSockets
 ####Hosting
 [Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
 [Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
+#### npm XSockets.NET
+[Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)  
+[Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Test)  
 ####Sensor Controller
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-basics)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-adding-state)  
