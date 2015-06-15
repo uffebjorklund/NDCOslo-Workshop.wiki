@@ -13,7 +13,7 @@
 [Configuration](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Configuration)  
 [WiFi](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-WiFi)  
 [Update](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Update)  
-####BLE
+###BLE
 [About](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-About)  
 [Support](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Support)  
 [GAP](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-GAP)  
@@ -24,40 +24,47 @@
 [Configure](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Configure)  
 [Connect](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Connect)  
 [Read/Write](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-ReadWrite)    
-####NODEJS
+###NODEJS
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Node-Install)  
 #### npm SensorTag
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/SensorTag-Install)  
 [Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/SensorTag-Test)  
 ##XSockets
-####Hosting
+###Hosting
 [Self-hosted](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)  
 [Configuration](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Configuration)  
 [Azure worker role](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Azure-worker-role)  
-#### npm XSockets.NET
+###Let's build a location based chat
+[Chat controller](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-chat-controller)  
+[Add name & location](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-chat-state)  
+[Target specific clients](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-chat-target-clients)  
+### npm XSockets.NET
 [Install](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)  
 [Test](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Test)  
-####Sensor Controller
+###Sensor Controller
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-basics)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-adding-state)  
-####Monitor Controller
+[Broadcast to all](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-broadcast)  
+[Target specific clients](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-target-clients)  
+###Monitor Controller
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-basics)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-adding-state)  
-####Testing With Putty
+[Turn sensor on/off](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-sensor-onoff)  
+###Testing With Putty
 [Custom protocol](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-custom-protocol)  
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
 [Impersonate sensor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-sensor)  
 [Impersonate monitor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-monitor)  
-####Scale Out
+###Scale Out
 [Azure Service Bus](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/ScaleOut-Azure-Service-Bus)  
 ##Suggested Clients
-####Web
-####Putty
-####C-Sharp
-####Custom TCP-IP
-####MQTT
-#####Client
-#####Publish To MQTT-broker
+[Web JavaScript](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-web)  
+[Putty](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-putty)  
+[C-Sharp](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-csharp)  
+[TCP-IP](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-tcpip)  
+###MQTT
+[client](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-mqttclient)  
+[publish](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-mqttpublish)  
 ##Links/Resources
 [Adafruit](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)  
 [Wikipedia](https://en.wikipedia.org/wiki/Bluetooth_low_energy)  
