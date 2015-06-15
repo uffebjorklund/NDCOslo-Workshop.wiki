@@ -4,7 +4,7 @@ TODO: Change to NDC protocol and add NDC protocol tutorial
 Before running the test you should have [setup a XSockets self-hosted server](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)
 
 ### Code
-Create a new file with `nano comm.js` and write a simple test. Replace the IP with the IP of your development machine.
+Create a new file with `nano sockettest.js` and write a simple test. Replace the IP with the IP of your development machine.
 
     var xsockets = require('xsockets.net');
     
@@ -27,9 +27,9 @@ Create a new file with `nano comm.js` and write a simple test. Replace the IP wi
     
 ###Test
 
-Run the test with `node comm.js` 
+Run the test with `node sockettest.js` 
 
-Then open up Putty and connect to the same sever as the script.
+Then open up Putty and connect to the same sever as the script, this would be the `192.168.x.x` of your machine.
 Then type in `PuttyProtocol` in Putty to do a handshake.
 Then send a message to nodejs by typing `generic|foo|hello from putty`
 
