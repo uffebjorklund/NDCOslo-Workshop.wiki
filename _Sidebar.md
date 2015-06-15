@@ -48,6 +48,7 @@
 [Target specific clients](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-target-clients)  
 ###Monitor Controller
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-basics)  
+[OnOpened](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-onopend)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-adding-state)  
 [Turn sensor on/off](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-sensor-onoff)  
 ###Testing With Putty
