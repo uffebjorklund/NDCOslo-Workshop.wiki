@@ -9,4 +9,5 @@
  8. Set origin to be `*` and uri to be `ws://replaceme.cloudapp.net:port` where `replaceme` should be replaced with your azure endpoint.
  9. Add a TCP endpoint for the port you want to use.
 
-Note that you can select local/cloud configuration to be able to run on localhost.
+Note: You can select local/cloud configuration to be able to run on localhost.
+Note: You should reference the project where your modules/plugins for XSockets is located to get them to Azure.
