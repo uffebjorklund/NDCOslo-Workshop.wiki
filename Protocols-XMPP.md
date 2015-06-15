@@ -4,3 +4,5 @@ Extensible Messaging and Presence Protocol
  * XML (text) based
  * No Quality of Service
  * Bigger footprint than MQTT and AMQP
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Protocols-AMQP)
