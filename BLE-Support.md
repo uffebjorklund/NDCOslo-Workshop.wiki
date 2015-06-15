@@ -8,3 +8,11 @@ Linux 3.4 and later through BlueZ 5.0
 Unison OS 5.2  
 
 Source: Wikipedia
+
+### Bluetooth classic comparison
+BLE does not support Audio-, Video- or File-streaming.
+But BLE outperforms Bluetooth classic in the implemented areas
+
+* Power consumption
+* Cost
+* Connection setup speed
