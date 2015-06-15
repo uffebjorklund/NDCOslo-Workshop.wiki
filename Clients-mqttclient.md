@@ -1,0 +1,1 @@
+The recomended MQTT client for testing is [MQTT.fx](http://mqttfx.jfx4ee.org/index.php/download)
