@@ -28,3 +28,9 @@ We will now start to see IR-Temperature data like
 And if we disable notifications by writing `00:00` to handle `0x22` (`0x26` if you have `CC2541`) the information will stop.
 
 `char-write-cmd 0x22 00:00`
+
+
+***
+
+[GATT-Server CC2541](http://processors.wiki.ti.com/images/a/a8/BLE_SensorTag_GATT_Server.pdf)
+[GATT-Server CC2650](http://go-dsp.com/sensorTag/tearDown.html)
