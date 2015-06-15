@@ -49,14 +49,14 @@
 [Impersonate monitor](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-monitor)  
 ####Scale Out
 [Azure Service Bus](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/ScaleOut-Azure-Service-Bus)  
-##Clients
+##Suggested Clients
 ####Web
 ####Putty
-####C#
-####Custom
+####C-Sharp
+####Custom TCP-IP
 ####MQTT
 #####Client
-#####Protocol Plugin
+#####Publish To MQTT-broker
 ##Links/Resources
 [Adafruit](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)  
 [Wikipedia](https://en.wikipedia.org/wiki/Bluetooth_low_energy)  
