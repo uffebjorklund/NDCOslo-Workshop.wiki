@@ -1,0 +1,1 @@
+To publish a message to MQTT you can use the `MqttPublish` extension method that is located in the `XSockets.Protocol.Mqtt.Modules.Extensions` namespace 
