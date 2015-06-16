@@ -14,4 +14,4 @@
 
 Lets try it with Putty!
 
-[next]()
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-chat-state)
