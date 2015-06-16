@@ -1,3 +1,5 @@
+### 3 - Let's build a chat!
+
 To only send messages to people at the same location we change the `Say` method to
 
     
@@ -8,4 +10,6 @@ To only send messages to people at the same location we change the `Say` method 
     }
     
 
-repeat the putty test...
+repeat the putty test...  
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSocketsNodeJs-Install)
