@@ -46,4 +46,4 @@ Type some basic nodejs for connecting to the sensortag. Since there might be man
 
 [SensorTag Documentation](https://github.com/sandeepmistry/node-sensortag)  
 
-[next]()
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)
