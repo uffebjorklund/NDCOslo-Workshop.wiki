@@ -26,4 +26,6 @@ If there is no connection after a few seconds you can do
 or
     
     reboot
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Pi-Update)
     
