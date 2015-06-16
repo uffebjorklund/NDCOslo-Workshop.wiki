@@ -60,6 +60,7 @@
 ###Scale Out
 [Azure Service Bus](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/ScaleOut-Azure-Service-Bus)  
 ##Suggested Clients
+[Overview](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-overview)
 [Web JavaScript](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-web)  
 [Putty](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-putty)  
 [C-Sharp](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-csharp)  
