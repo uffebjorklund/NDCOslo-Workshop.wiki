@@ -1,8 +1,8 @@
 TODO: Change to NDC protocol and add NDC protocol tutorial
 
 ###Pre-Req
-Before running the test you should have [setup a XSockets self-hosted server](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)
-
+* Before running the test you should have [setup a XSockets self-hosted server](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Self-hosted)
+* It will be easy to write this in Visual Studio since we have NodeJS-tools installed!
 ### Code
 Create a new file with `nano sockettest.js` and write a simple test. Replace the IP with the IP of your development machine.
 
