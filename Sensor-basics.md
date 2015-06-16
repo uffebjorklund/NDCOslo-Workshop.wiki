@@ -14,3 +14,5 @@ To start with we only have a method for `IrTempChange` and this method takes a s
         public double amb { get; set; }
     }
     
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-basics)
