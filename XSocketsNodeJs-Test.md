@@ -5,7 +5,7 @@ TODO: Change to NDC protocol and add NDC protocol tutorial
 * It will be easy to write this in Visual Studio since we have NodeJS-tools installed!
 ### Code
 Create a new file with `nano sockettest.js` and write a simple test. Replace the IP with the IP of your development machine.
-
+    
     var xsockets = require('xsockets.net');
     
     var c = new xsockets.TcpClient('192.168.254.154', 4502, ['generic']);
