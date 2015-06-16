@@ -3,6 +3,18 @@
     using XSockets.Core.XSocket;
     using XSockets.Core.XSocket.Helpers;
 
+    public class TempModel
+    {
+        /// <summary>
+        /// Object temperature
+        /// </summary>
+        public double obj { get; set; }
+        /// <summary>
+        /// Ambient temperature
+        /// </summary>
+        public double amb { get; set; }
+    }
+    
     /// <summary>
     /// Controller that sensor clients will use    
     /// </summary>
