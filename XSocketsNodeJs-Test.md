@@ -34,4 +34,14 @@ Then open up Putty and connect to the same sever as the script, this would be th
 Then type in `PuttyProtocol` in Putty to do a handshake.
 Then send a message to nodejs by typing `generic|foo|hello from putty`  
 
+    
+    var xsockets = require('xsockets.net');
+    var conn = new xsockets.TcpClient('192.168.254.182', 8080, ['sensor']);    
+    var sensor = c.controller('sensor');
+    sensor.onopen = function() {
+        //Start sending sensor data
+        console.log('READY TO SEND DATA');
+    };
+    c.open();
+    
 [next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-basics)
