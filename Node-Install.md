@@ -8,3 +8,5 @@ Then you can verify the version by running
 `node -v`
 
 This will probably output `v0.12.1`
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/SensorTag-Install)  
