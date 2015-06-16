@@ -16,3 +16,5 @@ To impersonate a sensor we will send data to the `Sensor` controller
     
     sensor|irtempdenabled|
     
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-impersonate-monitor)
