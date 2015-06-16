@@ -31,5 +31,6 @@ Run the test with `node sockettest.js`
 
 Then open up Putty and connect to the same sever as the script, this would be the `192.168.x.x` of your machine.
 Then type in `PuttyProtocol` in Putty to do a handshake.
-Then send a message to nodejs by typing `generic|foo|hello from putty`
+Then send a message to nodejs by typing `generic|foo|hello from putty`  
 
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-basics)
