@@ -37,3 +37,4 @@ Now, when we run the hcifonfig the BLE will be UP.
     
     `@reboot sudo hciconfig hci0 up`
     
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Connect)  
