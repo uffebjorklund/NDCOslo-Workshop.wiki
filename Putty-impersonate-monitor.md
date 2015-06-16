@@ -12,4 +12,4 @@ To impersonate a monitoring client we will send data to the `Monitor` controller
     
     monitor|enableirtemp|guid
     
-[next]()
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-overview)
