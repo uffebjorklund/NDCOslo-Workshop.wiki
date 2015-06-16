@@ -1,3 +1,4 @@
+### 2 - Let's build a chat!
     
     public string Name {get;set;}
     public string Location {get;set;}
@@ -15,4 +16,6 @@ Now set the values for name and location by using
 `chat|set_location|Oslo`  
 
 Then send a message with  
-`chat|say|hello putty world`
+`chat|say|hello putty world`  
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-chat-target-clients)
