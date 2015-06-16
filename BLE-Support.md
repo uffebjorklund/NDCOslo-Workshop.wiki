@@ -16,3 +16,5 @@ But BLE outperforms Bluetooth classic in the implemented areas
 * Power consumption
 * Cost
 * Connection setup speed
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-GAP)
