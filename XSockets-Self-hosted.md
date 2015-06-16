@@ -22,3 +22,5 @@ Code:
     }  
       
 By default the container will start endpoints on loopback and the machines other IP addresses. You will see the out put in the Console when the server starts 
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-Configuration)
