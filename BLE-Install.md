@@ -22,3 +22,5 @@
     make install
     
 Now, reboot with the BLE adapter inserted.
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Configure)  
