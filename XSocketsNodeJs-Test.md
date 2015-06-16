@@ -8,16 +8,16 @@ Create a new file with `nano sockettest.js` and write a simple test. Replace the
     
     
     var xsockets = require('xsockets.net');  
-    var c = new xsockets.TcpClient('192.168.254.154', 4502, ['generic']);  
-    var g = c.controller('generic');  
-    g.on('foo', function(d) {  
-        console.log('foo',d);  
+    var c = new xsockets.TcpClient('127.0.0.1', 8080, ['chat']);  
+    var g = c.controller('chat');  
+    g.on('say', function(d) {  
+        console.log('say',d);  
         g.send('bar','hello from nodejs');  
     });  
       
     g.onopen = function(ci) {
         console.log('connected controller generic');
-        g.send('foo', {text:'bar'});
+        g.send('say', {text:'bar'});
     }
     
     c.onconnected = function(d) {
