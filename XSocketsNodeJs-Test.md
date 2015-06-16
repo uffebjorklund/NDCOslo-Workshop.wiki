@@ -6,15 +6,15 @@ TODO: Change to NDC protocol and add NDC protocol tutorial
 ### Code
 Create a new file with `nano sockettest.js` and write a simple test. Replace the IP with the IP of your development machine.
     
-    var xsockets = require('xsockets.net');
     
-    var c = new xsockets.TcpClient('192.168.254.154', 4502, ['generic']);
-    var g = c.controller('generic');
-    g.on('foo', function(d) {
-        console.log('foo',d);
-        g.send('bar','hello from nodejs');
-    });
-    
+    var xsockets = require('xsockets.net');  
+    var c = new xsockets.TcpClient('192.168.254.154', 4502, ['generic']);  
+    var g = c.controller('generic');  
+    g.on('foo', function(d) {  
+        console.log('foo',d);  
+        g.send('bar','hello from nodejs');  
+    });  
+      
     g.onopen = function(ci) {
         console.log('connected controller generic');
         g.send('foo', {text:'bar'});
@@ -25,6 +25,7 @@ Create a new file with `nano sockettest.js` and write a simple test. Replace the
     }
     c.open();
     
+
 ###Test
 
 Run the test with `node sockettest.js` 
