@@ -4,7 +4,7 @@ There is a custom protocol for testing with `Putty` included in XSockets. That p
 
 Just inherit the PuttyProtocol like below and we have almost everything in place...
     
-    using XSockets.Core.Common.Protocol;
+        using XSockets.Core.Common.Protocol;
     using XSockets.Plugin.Framework;
     using XSockets.Plugin.Framework.Attributes;
     using XSockets.Protocol.Putty;
