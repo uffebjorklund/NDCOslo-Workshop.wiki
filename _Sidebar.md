@@ -47,11 +47,13 @@
 [Broadcast to all](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-broadcast)  
 [Target specific clients](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-target-clients)  
 [Confirm enable/disable](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-confirm-change)  
+[Complete](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-complete)    
 ###Monitor Controller
 [Basic](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-basics)  
 [OnOpened](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-onopend)  
 [Adding state](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-adding-state)  
 [Turn sensor on/off](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-sensor-onoff)  
+[Complete](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Monitor-complete)  
 ###Testing With Putty
 [Custom protocol](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-custom-protocol)  
 [Connecting](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Putty-connecting)  
