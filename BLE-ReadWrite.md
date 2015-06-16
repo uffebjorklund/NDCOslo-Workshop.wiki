@@ -34,6 +34,8 @@ And if we disable notifications by writing `00:00` to handle `0x22` (`0x26` if y
 
 #### GATT TABLES
 
+![TI-CC2541/CC2650](http://www.ti.com/ww/en/wireless_connectivity/sensortag2015/images/sensorTag-main-visual.png)
+
 [GATT-Server CC2541](http://processors.wiki.ti.com/images/a/a8/BLE_SensorTag_GATT_Server.pdf)  
 [GATT-Server CC2650](http://go-dsp.com/sensorTag/tearDown.html)  
 
