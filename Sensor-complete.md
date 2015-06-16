@@ -1,5 +1,4 @@
     using System.Threading.Tasks;
-    using Model;
     using XSockets.Core.XSocket;
     using XSockets.Core.XSocket.Helpers;
 
