@@ -68,6 +68,8 @@
 ###MQTT
 [client](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-mqttclient)  
 [publish](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Clients-mqttpublish)  
+##Azure  
+[Hosting & scaling](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Azure-hosting-scaling)  
 ##Links/Resources
 [Adafruit](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)  
 [Wikipedia](https://en.wikipedia.org/wiki/Bluetooth_low_energy)  
