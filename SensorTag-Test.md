@@ -43,3 +43,7 @@ Type some basic nodejs for connecting to the sensortag. Since there might be man
     //Start
     init();
     
+
+[SensorTag Documentation](https://github.com/sandeepmistry/node-sensortag)  
+
+[next]()
