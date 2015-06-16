@@ -38,9 +38,9 @@ Just inherit the PuttyProtocol like below and we have almost everything in place
 The IProtocolProxy module will allow you to have custom formatting of data before it is sent into the server. So in this case we want our stupid "extended" NdcProtocol to assume that we pass in temperatures when we send the "irtempchange" topic.
 
     
-    using System.Collections.Generic;
+        using System.Collections.Generic;
     using System.Linq;
-    using System.Text;    
+    using System.Text;
     using XSockets.Core.Common.Protocol;
     using XSockets.Core.Common.Socket.Event.Arguments;
     using XSockets.Core.Common.Socket.Event.Interface;
@@ -69,7 +69,7 @@ The IProtocolProxy module will allow you to have custom formatting of data befor
             {
                 case "irtempchange":
                     var v = d[2].Split(',');
-                    return new Message(new {obj=v[0],amb=v[1]}, d[1], d[0], JsonSerializer);
+                    return new Message(new { obj = v[0], amb = v[1] }, d[1], d[0], JsonSerializer);
                 default:
                     return new Message(d[2], d[1], d[0], JsonSerializer);
 
