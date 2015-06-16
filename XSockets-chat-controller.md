@@ -5,7 +5,7 @@
     
     public class Chat : XSocketController
     {
-        public override OnMessage(IMessage message)
+        public override void OnMessage(IMessage message)
         {
             this.InvokeToAll(message);
         }
