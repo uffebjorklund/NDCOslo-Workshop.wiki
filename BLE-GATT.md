@@ -22,4 +22,6 @@ Services are used to break data up into logic entities, and contain specific chu
 ####Characteristics
 The lowest level concept in GATT transactions is the Characteristic, which encapsulates a single data point (though it may contain an array of related data, such as X/Y/Z values from a 3-axis accelerometer, etc.).
 
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-Install)  
+
 [source](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt)
