@@ -13,18 +13,15 @@ Create a new file with `nano sockettest.js` and write a simple test. Replace the
     g.on('say', function(d) {  
         console.log('say',d);  
         g.send('bar','hello from nodejs');  
-    });  
-      
+    });        
     g.onopen = function(ci) {
         console.log('connected controller chat');
         g.send('say', {text:'bar'});
     }
-    
     c.onconnected = function(d) {
         console.log('connected', d);
     }
     c.open();
-    
 
 ###Test
 
@@ -34,9 +31,6 @@ Then open up Putty and connect to the same sever as the script, this would be th
 Then type in `PuttyProtocol` in Putty to do a handshake.
 Then send a message to nodejs by typing `generic|foo|hello from putty`  
 
-    
-    /*NOTE: You cant test this script on windows since there is no BLE support.
- * Deploy to the raspbery pi and install xsockets.net and sensortag to test! */
     
     var sensorTagLocation = 'sensortag';
     var xsocketsLocation = 'xsockets.net';
