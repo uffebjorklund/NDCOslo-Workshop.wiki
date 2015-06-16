@@ -4,3 +4,5 @@ As most things in XSockets the configuration is a plugin...
  2. Then set the IP/DNS and port
 
 Note: Add 2 or more configuration on separate ports to see that you can communicate `cross-endpoints`. This is good when you have simple clients with unsecure (maybe custom) protocols behind a firewall (with the server) and the another public endpoint for encrypted traffic. They will still be able to communicate with each other.
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/XSockets-chat-controller)
