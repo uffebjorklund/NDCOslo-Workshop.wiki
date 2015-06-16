@@ -4,4 +4,6 @@ Once a connection is established between a peripherals and central device commun
 
 ![Connected Topology](https://learn.adafruit.com/system/assets/assets/000/013/826/medium800/microcontrollers_ConnectedTopology.png?1390836031)
 
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/BLE-GATT)  
+
 [source](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt)
