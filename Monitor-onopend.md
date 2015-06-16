@@ -4,4 +4,6 @@ The information we want to include for each Sensor client is:
 * id (connectionid)
 * obj (object temperature)
 * amb (ambient temperature)
-* name (name of sensor)
+* name (name of sensor)  
+
+[next](https://github.com/uffebjorklund/NDCOslo-Workshop/wiki/Sensor-broadcast)
