@@ -16,7 +16,7 @@ Create a new file with `nano sockettest.js` and write a simple test. Replace the
     });  
       
     g.onopen = function(ci) {
-        console.log('connected controller generic');
+        console.log('connected controller chat');
         g.send('say', {text:'bar'});
     }
     
