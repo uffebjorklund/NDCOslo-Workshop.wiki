@@ -1,4 +1,4 @@
-Here we fill in our SensorController!  
+Here we fill in our SensorController! The sensor controller is what will communicate with our sensortag
 
 To start with we only have a method for `IrTempChange` and this method takes a strongly typed parameter.
     
